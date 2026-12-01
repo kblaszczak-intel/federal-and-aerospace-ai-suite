@@ -11,7 +11,7 @@ live camera analytics, evidence search, mission documents, alerts, and speech. I
 Open Edge Platform microservices — DL Streamer Pipeline Server with YOLO26s detection on the NPU,
 Chat Q&A with a local LLM on the GPU, Audio Analyzer (Whisper) for speech-to-text, and Text To
 Speech (SpeechT5) — and runs entirely on the device. It can be deployed on top of the
-Edge Node Infrastructure software - an edge computing platform, which enables hardware
+Open Edge Platform Infrastructure software - an edge computing platform, which enables hardware
 acceleration capabilities. See [Infrastructure Setup](handheld-multi-modal/docs/user-guide/infrastructure-setup.md) for build and provisioning steps.
 
 See [`handheld-multi-modal/`](handheld-multi-modal/README.md).
